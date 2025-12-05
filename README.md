@@ -154,5 +154,5 @@ Open an issue or submit a pull request anytime ✨
 # 📄 License
 MIT License — feel free to use & modify in your research.
 
-
-# 👨‍🔬 Scientific and user-friendly — for protein domain visualization at any scale.
+# 
+**👨‍🔬 Scientific and user-friendly — for protein domain visualization at any scale.**
