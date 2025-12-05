@@ -147,7 +147,7 @@ Opportunities for enhancement:
 - Faster rendering for 10k+ proteins
 - More export formats (SVG/PDF)
 - Richer annotations & tooltips
-- 
+
 Open an issue or submit a pull request anytime ✨
 
 
