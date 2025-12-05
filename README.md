@@ -10,11 +10,11 @@ Protein Domain Architecture Visualization Tool
 - [📄 Input File Format](#-input-file-format)
 - [🚀 Usage](#-usage)
 - [📤 Output Files](#-output-files)
-- [🖼 Example Output](#-example-output)
-- [⚙ Advanced Options](#-advanced-options)
+- [⚙ Language Settings](#-language-settings)
 - [💡 Recommended Project Structure](#-recommended-project-structure)
 - [🤝 Contribution](#-contribution)
 - [📄 License](#-license)
+
 
 # ✨ Overview
 
@@ -34,6 +34,7 @@ It intelligently:
 Perfect for: domain annotation datasets, proteome-wide visualization,
 scientific figures, and automated workflows.
 
+
 # 🔍 Features
 | Feature                | Description                                    |
 | ---------------------- | ---------------------------------------------- |
@@ -46,15 +47,112 @@ scientific figures, and automated workflows.
 | 🧮 Legend Generation   | Auto-built, sorted domain types                |
 | 🔁 Reproducibility     | Same input → same visual architecture          |
 
+
 # 📥 Installation
 
-Clone the repository:
-```
+- **Clone the repository:**
+```bash
 git clone https://github.com/duonguet/drawProteins.git
 
 cd drawProteins
 ```
-Install dependencies:
-```
+- **Install dependencies:**
+```bash
 pip install pandas numpy matplotlib
 ```
+
+
+# 📄 Input File Format
+
+- **Your data file must contain the following columns:**
+
+| Column             | Description                                    |
+| ------------------ | ---------------------------------------------- |
+| `protein_id`       | Protein identifier                             |
+| `domain_name`      | Domain name/type                               |
+| `start`            | Domain start position (aa)                     |
+| `end`              | Domain end position (aa)                       |
+| `length`           | Full protein length                            |
+| `color` (optional) | HEX color (`#RRGGBB`), otherwise auto-assigned |
+
+- **Example:**
+```powershell
+protein_id    domain_name   start   end   length   color
+P001          Kinase        10      85    320      #FF8800
+P001          SH3           110     160   320
+P002          AAA           50      200   600
+```
+
+
+# 🚀 Usage
+
+- **Basic usage:**
+```bash
+python drawProteins.py -i input.xlsx
+```
+
+- **Specify output filename (without extension):**
+```bash
+python drawProteins.py -i input.tsv -o protein_architecture
+```
+
+- **Hide domain labels:**
+```bash
+python drawProteins.py -i data.xlsx --no-labels
+```
+
+- **Output files are timestamp-appended** to avoid overwriting:
+```markdown
+protein_architecture__1700000000.png
+protein_architecture__1700000000.tsv
+```
+
+
+# 📤 Output Files
+| File   | Description                                |
+| ------ | ------------------------------------------ |
+| `.png` | Final rendered figure                      |
+| `.tsv` | Metadata of drawn domains incl. HEX colors |
+
+
+# ⚙ Language Settings
+JSON language settings — English/Vietnamese UI text
+```json
+{
+  "LANG": "en",
+  "choices": ["en", "vi"]
+}
+```
+
+
+# 💡 Recommended Project Structure
+```pgsql
+drawProteins/
+│
+├── drawProteins.py
+├── README.md
+├── config.json           # language settings
+├── example/
+│     ├── test.xlsx
+│     └── output.png
+└── named_color.xlsx
+```
+Fully supports localization (EN/VI) if enabled in your config.
+
+
+# 🤝 Contribution
+Contributions are very welcome!
+
+Opportunities for enhancement:
+- Faster rendering for 10k+ proteins
+- More export formats (SVG/PDF)
+- Richer annotations & tooltips
+- 
+Open an issue or submit a pull request anytime ✨
+
+
+# 📄 License
+MIT License — feel free to use & modify in your research.
+
+
+# 👨‍🔬 Scientific and user-friendly — for protein domain visualization at any scale.
