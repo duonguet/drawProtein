@@ -134,7 +134,8 @@ drawProteins/
 ├── config.json           # language settings
 ├── example/
 │     ├── test.xlsx
-│     └── output.png
+│     ├── output_test.png
+│     └── output_test.tsv
 └── named_colors.xlsx
 ```
 Fully supports localization (EN/VI) if enabled in your config.
