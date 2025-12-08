@@ -82,7 +82,8 @@ P001          Kinase        10      85    320      #FF8800
 P001          SH3           110     160   320
 P002          AAA           50      200   600
 ```
-
+- **Output (.PNG):**
+<img width="3000" height="900" alt="test__1765165861" src="https://github.com/user-attachments/assets/646601ac-19ac-40c7-8738-16dc2379ee6c" />
 
 # 🚀 Usage
 
