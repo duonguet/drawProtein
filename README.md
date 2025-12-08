@@ -58,7 +58,7 @@ cd drawProteins
 ```
 - **Install dependencies:**
 ```bash
-pip install pandas numpy matplotlib
+pip install pandas numpy==1.26.4 matplotlib==3.7.5 openpyxl
 ```
 
 
@@ -135,7 +135,7 @@ drawProteins/
 ├── example/
 │     ├── test.xlsx
 │     └── output.png
-└── named_color.xlsx
+└── named_colors.xlsx
 ```
 Fully supports localization (EN/VI) if enabled in your config.
 
