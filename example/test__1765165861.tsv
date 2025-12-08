@@ -1,0 +1,4 @@
+protein_id	domain_name	start	end	length	color
+P001	Kinase	10	85	320	#ff8800
+P001	SH3	110	160	320	#e6dc45
+P002	AAA	50	200	600	#b045e6
